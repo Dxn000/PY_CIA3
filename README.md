@@ -44,8 +44,4 @@ so newly added records work automatically.
 Records added in Patient Management are saved to the CSV and every page recalculates on the next run.
 This is real-time-style analytics on entered records, not a connection to any clinic system.
 
-## Deploy
-Push to GitHub, then at share.streamlit.io choose the repo and `app.py`. Community Cloud storage is
-temporary, so added records reset on restart; use the download button in Data Management to keep them.
 
-Descriptive analysis only. Not for diagnosis or treatment.
