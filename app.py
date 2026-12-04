@@ -1,13 +1,3 @@
-"""
-CampusCare | Smart Campus Medical Clinic Analytics and Patient Visit Monitoring Dashboard
-CHRIST University | Python, Streamlit, Pandas, NumPy, Plotly
-
-Single-file app. Sections:
-  1. Imports
-  2. DATA LOGIC   - cleaning, validation and analysis functions (pure pandas / NumPy)
-  3. UI THEME     - light and dark palettes, CSS and small HTML components
-  4. APP          - file helpers, sidebar, filters and the 10 dashboard pages
-"""
 import html
 import os
 import re
